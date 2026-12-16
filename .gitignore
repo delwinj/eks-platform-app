@@ -1,0 +1,15 @@
+# Local / secrets
+mise.local.toml
+.env
+*.pem
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
